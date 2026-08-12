@@ -1,4 +1,4 @@
----Hola
+--- Hola
 
 Recién instalo Gentoo por primera vez, así que esto es necesario
 no creo que la gente experimentada pierda tiempo haciendo esto.
