@@ -1,0 +1,101 @@
+Portage 3.0.81.2 (python 3.14.6-final-0, default/linux/amd64/23.0/desktop/systemd, gcc-15, glibc-2.43-r2, 6.18.41-gentoo x86_64)
+=================================================================
+System uname: Linux-6.18.41-gentoo-x86_64-AMD_Ryzen_5_9600X_6-Core_Processor-with-glibc2.43
+KiB Mem:    15460960 total,   8533208 free
+KiB Swap:    2825212 total,   2825212 free
+Timestamp of repository gentoo: Wed, 12 Aug 2026 00:15:00 +0000
+Head commit of repository gentoo: 6622796b6162d6f41b6556041027f19e7964028e
+Timestamp of repository guru: Thu, 06 Aug 2026 09:00:57 +0000
+Head commit of repository guru: 4410912c03b777b5a0bd9acd2226018d22d8e256
+
+Head commit of repository hyproverlay: 4a67e6c13847e4a324a9437c05cf808a06df77dc
+
+sh bash 5.3_p15
+ld GNU ld (Gentoo 2.46.0 p1) 2.46.0
+app-misc/pax-utils:        1.3.10::gentoo
+app-shells/bash:           5.3_p15::gentoo
+dev-build/autoconf:        2.72-r7::gentoo
+dev-build/automake:        1.18.1-r1::gentoo
+dev-build/cmake:           4.3.4::gentoo
+dev-build/libtool:         2.5.4::gentoo
+dev-build/make:            4.4.1-r102::gentoo
+dev-build/meson:           1.11.1::gentoo
+dev-lang/perl:             5.42.2::gentoo
+dev-lang/python:           3.14.6_p1::gentoo
+dev-lang/rust:             1.95.0::gentoo
+dev-lang/rust-bin:         1.94.1::gentoo, 1.95.0::gentoo
+llvm-core/clang:           21.1.8::gentoo, 22.1.8::gentoo
+llvm-core/lld:             21.1.8-r1::gentoo
+llvm-core/llvm:            21.1.8::gentoo, 22.1.8::gentoo
+sys-apps/baselayout:       2.18-r1::gentoo
+sys-apps/sandbox:          2.49::gentoo
+sys-apps/systemd:          260.1-r2::gentoo
+sys-devel/binutils:        2.46.0::gentoo
+sys-devel/binutils-config: 5.6::gentoo
+sys-devel/gcc:             15.3.0::gentoo
+sys-devel/gcc-config:      2.12.2::gentoo
+sys-kernel/linux-headers:  6.18::gentoo (virtual/os-headers)
+sys-libs/glibc:            2.43-r2::gentoo
+Repositories:
+
+gentoo
+    location: /var/db/repos/gentoo
+    sync-type: rsync
+    sync-uri: rsync://rsync.gentoo.org/gentoo-portage
+    priority: -1000
+    volatile: False
+    sync-rsync-verify-max-age: 3
+    sync-rsync-extra-opts: 
+    sync-rsync-verify-metamanifest: yes
+    sync-rsync-verify-jobs: 1
+
+guru
+    location: /var/db/repos/guru
+    sync-type: git
+    sync-uri: https://github.com/gentoo-mirror/guru.git
+    masters: gentoo
+    volatile: False
+
+hyproverlay
+    location: /var/db/repos/hyproverlay
+    sync-type: git
+    sync-uri: https://codeberg.org/hyproverlay/hyproverlay.git
+    masters: gentoo
+    volatile: False
+
+Binary Repositories:
+
+gentoobinhost
+    location: /var/cache/binhost/gentoobinhost
+    priority: 1
+    sync-uri: https://distfiles.gentoo.org/releases/amd64/binpackages/23.0/x86-64
+    verify-signature: True
+
+ACCEPT_KEYWORDS="amd64"
+ACCEPT_LICENSE="* -@EULA"
+CBUILD="x86_64-pc-linux-gnu"
+CFLAGS="-march=native -O2 -pipe"
+CHOST="x86_64-pc-linux-gnu"
+CONFIG_PROTECT="/etc /usr/share/config"
+CONFIG_PROTECT_MASK="/etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/revdep-rebuild /etc/sandbox.d"
+CXXFLAGS="-march=native -O2 -pipe"
+DISTDIR="/var/cache/distfiles"
+ENV_UNSET="CARGO_HOME DBUS_SESSION_BUS_ADDRESS DISPLAY GDK_PIXBUF_MODULE_FILE GOBIN GOPATH PERL5LIB PERL5OPT PERLPREFIX PERL_CORE PERL_MB_OPT PERL_MM_OPT XAUTHORITY XDG_CACHE_HOME XDG_CONFIG_DIRS XDG_CONFIG_HOME XDG_DATA_DIRS XDG_DATA_HOME XDG_RUNTIME_DIR XDG_STATE_HOME"
+FCFLAGS="-march=native -O2 -pipe"
+FEATURES="assume-digests binpkg-docompress binpkg-dostrip binpkg-logs binpkg-multi-instance buildpkg-live compress-index config-protect-if-modified distlocks ebuild-locks fixlafiles ipc-sandbox merge-sync merge-wait multilib-strict network-sandbox news parallel-fetch pid-sandbox pkgdir-index-trusted preserve-libs protect-owned qa-unresolved-soname-deps sandbox strict unknown-features-warn unmerge-logs unmerge-orphans userfetch userpriv usersandbox usersync xattr"
+FFLAGS="-march=native -O2 -pipe"
+GENTOO_MIRRORS="https://gentoo.zero.com.ar/gentoo/     https://gentoo.c3sl.ufpr.br/     https://mirrors.kernel.org/gentoo/"
+LANG="es_PE.UTF-8"
+LDFLAGS="-Wl,-O1 -Wl,--as-needed -Wl,-z,pack-relative-relocs"
+LEX="flex"
+MAKEOPTS="-j9 -l12"
+PKGDIR="/var/cache/binpkgs"
+PORTAGE_COMPRESS="bzip2"
+PORTAGE_CONFIGROOT="/"
+PORTAGE_RSYNC_OPTS="--recursive --links --safe-links --perms --times --omit-dir-times --compress --force --whole-file --delete --stats --human-readable --timeout=180 --exclude=/distfiles --exclude=/local --exclude=/packages --exclude=/.git"
+PORTAGE_TMPDIR="/var/tmp"
+RUSTFLAGS=" -C target-cpu=native"
+SHELL="/usr/bin/zsh"
+USE="X a52 aac acl acpi alsa amd64 avif bluetooth branding bzip2 cairo cdda cdr cet crypt cups dbus dri dts dvd dvdr encode exif flac gdbm gif gless2 gpm gtk gui iconv icu ipv6 jpeg jpegxl lcms libnotify libtirpc mad mng modules-sign mp3 mp4 mpeg multilib ncurses nls ogg opengl openmp pam pango pcre pdf pipewire png policykit ppds pulseaudio qml qt6 readline screencast sdl seccomp sound spell ssl startup-notification svg systemd test-rust tiff truetype udev udisks unicode upower usb vorbis vulkan wayland webp wxwidgets x264 xattr xcb xft xml xv xwayland zlib" ABI_X86="64" ADA_TARGET="gcc_15" APACHE2_MODULES="authn_core authz_core socache_shmcb unixd actions alias auth_basic authn_anon authn_dbm authn_file authz_dbm authz_groupfile authz_host authz_owner authz_user autoindex cache cgi cgid dav dav_fs dav_lock deflate dir env expires ext_filter file_cache filter headers include info log_config logio mime mime_magic negotiation rewrite setenvif speling status unique_id userdir usertrack vhost_alias" CALLIGRA_FEATURES="karbon sheets words" COLLECTD_PLUGINS="df interface irq load memory rrdtool swap syslog" CPU_FLAGS_X86="mmx mmxext sse sse2 aes avx avx2 avx512_bf16 avx512_bitalg avx512_vbmi2 avx512_vnni avx512_vp2intersect avx512_vpopcntdq avx512bw avx512cd avx512dq avx512f avx512ifma avx512vbmi avx512vl avx_vnni bmi1 bmi2 f16c fma3 pclmul popcnt rdrand sha sse3 sse4_1 sse4_2 sse4a ssse3 vpclmulqdq" ELIBC="glibc" GPSD_PROTOCOLS="ashtech aivdm earthmate evermore fv18 garmin garmintxt gpsclock greis isync itrax navcom oncore skytraq superstar2 tsip tripmate tnt" GUILE_SINGLE_TARGET="3-0" GUILE_TARGETS="3-0" INPUT_DEVICES="libinput" KERNEL="linux" LCD_DEVICES="bayrad cfontz glk hd44780 lb216 lcdm001 mtxorb text" LLVM_TARGETS="X86" LUA_SINGLE_TARGET="lua5-1" LUA_TARGETS="lua5-1" OFFICE_IMPLEMENTATION="libreoffice" PHP_TARGETS="php8-3" POSTGRES_TARGETS="postgres17" PYTHON_SINGLE_TARGET="python3_14" PYTHON_TARGETS="python3_14" QEMU_SOFTMMU_TARGETS="x86_64" RUBY_TARGETS="ruby33" VIDEO_CARDS="amdgpu radeonsi mesa" XTABLES_ADDONS="quota2 psd pknock lscan length2 ipv4options ipp2p iface geoip fuzzy condition tarpit sysrq proto logmark ipmark dhcpmac delude chaos account"
+Unset:  ADDR2LINE, AR, ARFLAGS, AS, ASFLAGS, CC, CCLD, CONFIG_SHELL, CPP, CPPFLAGS, CTARGET, CXX, CXXFILT, ELFEDIT, EMERGE_DEFAULT_OPTS, EXTRA_ECONF, F77FLAGS, FC, GCOV, GPROF, INSTALL_MASK, LC_ALL, LD, LFLAGS, LIBTOOL, LINGUAS, MAKE, MAKEFLAGS, NM, OBJCOPY, OBJDUMP, PORTAGE_BINHOST, PORTAGE_BUNZIP2_COMMAND, PORTAGE_COMPRESS_FLAGS, PORTAGE_RSYNC_EXTRA_OPTS, PYTHONPATH, RANLIB, READELF, SIZE, STRINGS, STRIP, YACC, YFLAGS
+
