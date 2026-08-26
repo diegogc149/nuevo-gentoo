@@ -1,0 +1,1 @@
+Linux gentoo 6.18.41-gentoo #6 SMP PREEMPT_DYNAMIC Sun Aug 23 16:30:26 -05 2026 x86_64 13th Gen Intel(R) Core(TM) i5-13420H GenuineIntel GNU/Linux

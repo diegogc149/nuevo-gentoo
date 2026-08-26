@@ -1,0 +1,4 @@
+sys-kernel/installkernel dracut secureboot
+# required by www-client/firefox-140.13.0::gentoo[system-libvpx]
+# required by www-client/firefox (argument)
+>=media-libs/libvpx-1.16.0 postproc
